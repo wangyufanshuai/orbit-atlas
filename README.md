@@ -34,7 +34,7 @@ checksummed governance dossier 位于 `dist/release/orbit-atlas-v233-governance-
 开发模式：
 
 ```powershell
-cd E:\86137\myai\solar_sim\next-web
+cd <path-to-orbit-atlas>
 npm install
 npm run dev
 ```
